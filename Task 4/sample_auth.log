@@ -1,0 +1,10 @@
+Dec 07 02:10:01 demo-server sshd[1001]: Failed password for invalid user admin from 192.0.2.10 port 50101 ssh2
+Dec 07 02:10:08 demo-server sshd[1002]: Failed password for invalid user admin from 192.0.2.10 port 50102 ssh2
+Dec 07 02:10:15 demo-server sshd[1003]: Failed password for invalid user admin from 192.0.2.10 port 50103 ssh2
+Dec 07 02:10:22 demo-server sshd[1004]: Failed password for root from 192.0.2.10 port 50104 ssh2
+Dec 07 02:10:29 demo-server sshd[1005]: Failed password for root from 192.0.2.10 port 50105 ssh2
+Dec 07 10:25:10 demo-server sshd[1101]: Failed password for nirmal from 198.51.100.23 port 50201 ssh2
+Dec 07 10:25:55 demo-server sshd[1102]: Failed password for nirmal from 198.51.100.23 port 50202 ssh2
+Dec 07 23:40:02 demo-server sshd[1201]: Failed password for invalid user guest from 203.0.113.7 port 50301 ssh2
+Dec 07 23:40:09 demo-server sshd[1202]: Failed password for invalid user guest from 203.0.113.7 port 50302 ssh2
+Accepted password for demo-user from 198.51.100.50 port 50400 ssh2
