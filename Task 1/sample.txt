@@ -1,0 +1,2 @@
+CodeNova Cybersecurity Internship - Task 1 sample file.
+Use this file to practise hashing and checksum verification.
